@@ -1,0 +1,8 @@
+{
+  "name": "AIVidStudio",
+  "description": "A comprehensive AI video creation platform featuring motion transfer, VFX generation, lip-syncing, and LUT creation tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
